@@ -15,12 +15,13 @@ import type {
 const STORAGE_KEY = "marketing_solution_studio_v1";
 
 const DEFAULT_BRAND: BrandKnowledge = {
-  voice: "",
-  audience: "",
-  approvedFacts: "",
-  neverSay: "",
-  doDont: "",
-  notes: "",
+  voice: "Clear, confident, human-first, and practical. No buzzword fluff.",
+  audience: "In-house marketing teams, founders, and brand managers.",
+  approvedFacts:
+    "Marketing Solution assists marketing teams with Producer, Clipper, Designer, and Scheduler agents backed by Brand Knowledge.",
+  neverSay: "Guaranteed viral views, 100% automated replacement of human marketers.",
+  doDont: "Do use concrete hooks and short sentences. Don't make unverified ROI promises.",
+  notes: "Short 30-second hooks with clear camera directions perform best.",
 };
 
 const DEFAULT_SETTINGS: ConnectionSettings = {

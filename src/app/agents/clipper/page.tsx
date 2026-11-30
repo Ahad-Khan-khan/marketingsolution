@@ -7,14 +7,32 @@ import AgentChatPanel from "@/components/AgentChatPanel";
 import { useStore } from "@/lib/store";
 import type { ClipperOutput } from "@/lib/types";
 
+const DEFAULT_SRT = `1
+00:00:00,000 --> 00:00:12,000
+Most marketing teams waste hours every week juggling disconnected AI tools and rewriting generic scripts.
+
+2
+00:00:12,500 --> 00:00:26,000
+When you give AI your brand voice, approved facts, and strict guardrails first, every output sounds like your team wrote it.
+
+3
+00:00:26,500 --> 00:00:40,000
+Instead of replacing marketers, four specialized agents handle research, clipping, thumbnail prompts, and scheduling together.
+
+4
+00:00:40,500 --> 00:00:54,000
+You stay in full control—reviewing, approving, and publishing from one Content Studio.`;
+
 export default function ClipperPage() {
   const { callWebhook, addItem } = useStore();
   const videoInputRef = useRef<HTMLInputElement>(null);
   const srtInputRef = useRef<HTMLInputElement>(null);
 
-  const [videoFileName, setVideoFileName] = useState("");
-  const [videoUrl, setVideoUrl] = useState("");
-  const [srt, setSrt] = useState("");
+  const [videoFileName, setVideoFileName] = useState("sample_marketing_talk.mp4");
+  const [videoUrl, setVideoUrl] = useState(
+    "https://sample-videos.com/video321/mp4/720/big_buck_bunny_720p_1mb.mp4"
+  );
+  const [srt, setSrt] = useState(DEFAULT_SRT);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [output, setOutput] = useState<ClipperOutput | null>(null);

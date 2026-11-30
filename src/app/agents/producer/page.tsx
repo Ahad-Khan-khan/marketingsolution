@@ -10,9 +10,11 @@ import type { ProducerOutput } from "@/lib/types";
 export default function ProducerPage() {
   const { brandKnowledge, callWebhook, addItem } = useStore();
 
-  const [projectName, setProjectName] = useState("Untitled project");
-  const [niche, setNiche] = useState("");
-  const [topic, setTopic] = useState("");
+  const [projectName, setProjectName] = useState("AI Marketing Launch");
+  const [niche, setNiche] = useState("B2B SaaS & Marketing Teams");
+  const [topic, setTopic] = useState(
+    "How AI agents help marketing teams ship 5x faster without losing brand voice"
+  );
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [output, setOutput] = useState<ProducerOutput | null>(null);

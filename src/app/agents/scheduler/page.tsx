@@ -27,10 +27,14 @@ export default function SchedulerPage() {
   const [selectedDate, setSelectedDate] = useState(toIsoDate(today));
 
   const [selectedItemId, setSelectedItemId] = useState("");
-  const [title, setTitle] = useState("");
-  const [caption, setCaption] = useState("");
+  const [title, setTitle] = useState("AI Content Studio Launch Reel");
+  const [caption, setCaption] = useState(
+    "Your marketing team doesn't need replacing—it needs the right AI workflow behind it. #AIMarketing #ContentStudio"
+  );
   const [time, setTime] = useState("18:00");
-  const [videoUrl, setVideoUrl] = useState("");
+  const [videoUrl, setVideoUrl] = useState(
+    "https://sample-videos.com/video321/mp4/720/big_buck_bunny_720p_1mb.mp4"
+  );
   const [publishNow, setPublishNow] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);

@@ -10,8 +10,8 @@ out/
 !.env.example
 
 # Local n8n workflow exports (contain embedded API keys)
-Workflow *.json
-n8n/
+/Workflow *.json
+/n8n/
 
 # OS / editor
 .DS_Store
